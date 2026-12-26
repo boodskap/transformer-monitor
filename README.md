@@ -5,8 +5,10 @@ A small solar box that you can print and build yourself. It watches a **distribu
 > [!CAUTION]
 > **A transformer can kill without being touched.** Only the utility's or the owner's authorised electrician may fit, open or remove any part of this, **with the transformer switched off on both sides, tested dead and earthed**. The clamps go round insulated low-voltage cables only. Nothing of it goes near the high-voltage side. Read [Electrical safety](#electrical-safety) first.
 
-> [!IMPORTANT]
-> This is a proof of concept. The program compiles for the board and its logic is tested on a computer, but nothing has been printed, wired, run on a real board or fitted to a transformer yet. Have someone qualified check the design, the wiring and the fitting before you use it. Companies are welcome to take it further: see [To make this a product](#to-make-this-a-product).
+> [!NOTE]
+> This is an open-source prototype, shared for you to build, learn from and improve. The programs are tested on a computer, and trying them on real boards is the next step. Please review the design for your own needs and use it at your own discretion. If you build one, we'd love to hear how it goes. Companies are welcome to take it further: see [To make this a product](#to-make-this-a-product).
+>
+> **This product works with mains power or safety. Have a qualified person check it before use, and don't rely on it as your only protection.**
 
 **Who it is for:** electricity distribution companies, and the owners of private transformers: factories, housing societies, hospitals, farms, telecom sites and solar plants. It helps to find overloaded and badly balanced transformers before they fail. **If the transformer belongs to the utility, you need its written permission.** Do not climb up or clamp anything yourself.
 
