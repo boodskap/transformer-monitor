@@ -210,6 +210,8 @@ The board replaces the wiring above. The radio boards are the same bought ones, 
 > [!IMPORTANT]
 > This board has been designed and checked on a computer only. Nobody has made or tested one. Have someone qualified review it before you order it. This is version 0.1.
 
+**Try its shape on paper first.** Print the [paper template](hardware/pcb/fabrication/transformer_monitor_paper_template.pdf) on A4 at 100 % ("Actual size"), check its rulers, stick it on card, cut it out and lay it in the printed case. It shows the outline, the screw holes and the height, not the circuit.
+
 **What is different from the hand wiring**
 
 - The D0 pin does not have to be cut, because D0 is not joined to the LoRa board here.
