@@ -64,6 +64,10 @@ Nothing in this design is joined to the mains. The danger is in reaching the cab
 
 The pictures are drawn from the 3D model. The distances are much shorter than in reality, and the tank and cables are only hinted at. They show the [circuit board](#circuit-board); a hand-wired unit has the two radio boards stacked and loose resistors instead. Bought parts are simplified. The size of the clamps comes from a seller's drawing that we could not confirm.
 
+![Top and bottom of the circuit board](docs/images/pcb.png)
+
+![The board with the radio boards on it](docs/images/pcb_assembled.png)
+
 ## How it works
 
 **Current.** A clamp is a ring that opens. The current in the cable makes a small voltage in it, 0.333 V at the clamp's rated current. A converter board takes 512 samples a second for a tenth of a second for each phase, and the program works out the true effective (RMS) value.
@@ -199,9 +203,7 @@ If you use fewer than three clamps, join each unused terminal 1, 2 or 3 to C. Ot
 
 ## Circuit board
 
-![Top and bottom of the circuit board](docs/images/pcb.png)
-
-![The board with the radio boards on it](docs/images/pcb_assembled.png)
+The pictures of the board are [further up, beside the other pictures of the product](#how-it-fits-together).
 
 The board replaces the wiring above. The radio boards are the same bought ones, and the program does not change. The pictures of the radio boards are simplified.
 
