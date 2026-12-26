@@ -1,0 +1,12 @@
+partdown 3
+part "Ferrite pot magnet" {
+  bought
+  designation "Ferrite pot magnet, 25 mm, with M4 thread, for up to 200 °C"
+  mass 17 g
+  color "#a9adb0"
+  sketch plan on xy { disc = circle(d: 25 mm) }
+  body = extrude(plan, 7 mm)
+  screw_hole = hole(body.top, at: [0, 0], d: 3.3 mm, depth: 5 mm)
+  frame face = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame top = place(origin: [0, 0, 7 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

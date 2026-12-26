@@ -1,0 +1,18 @@
+partdown 3
+part "Current clamp" {
+  bought
+  designation "Split-core current transformer, 36 mm opening, 0.333 V output, built-in resistor"
+  mass 310 g
+  color "#2f3336"
+  // rough: sizes read from a search excerpt of YHDC's SCT036 sheet, not from the drawing itself
+  let thick = 41 mm
+  sketch plan on xy(-thick / 2) { outline = rect(66 mm, 92 mm, corner: 9 mm, center: [0, -6 mm]) - circle(d: 36 mm) }
+  body = extrude(plan, thick)
+  // The gap where it opens, and the latch
+  sketch gap_plan on yz { gap = rect(1 mm, 60 mm, center: [6 mm, 0]) }
+  gap = cut(gap_plan, depth: 40 mm, from: 32 mm)
+  other_gap = mirror(gap, across: yz)
+  sketch latch_plan on yz(32 mm) { latch = rect(20 mm, 14 mm, center: [6 mm, 0], corner: 2 mm) }
+  latch = extrude(latch_plan, 5 mm)
+  frame bore = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

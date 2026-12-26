@@ -1,0 +1,66 @@
+{
+ "case": "../transformer_monitor.step",
+ "z": 19.85,
+ "ignore": [
+  "Our own board from hardware/pcb",
+  "XIAO nRF52840",
+  "LoRa radio board",
+  "Plug socket",
+  "Circuit board",
+  "ADS1115 board"
+ ],
+ "add": [
+  {
+   "name": "Tray screw head",
+   "box": [
+    5,
+    5,
+    2.1
+   ],
+   "at": [
+    31,
+    15.5,
+    17.35
+   ]
+  },
+  {
+   "name": "Tray screw head",
+   "box": [
+    5,
+    5,
+    2.1
+   ],
+   "at": [
+    31,
+    -15.5,
+    17.35
+   ]
+  },
+  {
+   "name": "Tray screw head",
+   "box": [
+    5,
+    5,
+    2.1
+   ],
+   "at": [
+    -31,
+    15.5,
+    17.35
+   ]
+  },
+  {
+   "name": "ADS1115 board on its pins",
+   "box": [
+    28,
+    18,
+    4.5
+   ],
+   "at": [
+    -17.8,
+    -10.4,
+    23.95
+   ]
+  }
+ ]
+}

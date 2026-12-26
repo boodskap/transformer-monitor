@@ -1,0 +1,13 @@
+partdown 3
+part "Holding strip" {
+  material "304 stainless"
+  made by saw then drill
+  color "#c9cdd0"
+  param pitch = 60 mm in 45..80 mm "Between the holes"
+  sketch plan on xy { outline = rect(pitch + 20 mm, 20 mm, center: [pitch / 2, 0], corner: 3 mm) }
+  body = extrude(plan, 2 mm)
+  // An M4 x 6 mm screw in each goes into its magnet
+  holes = hole(body.top, at: [[0, 0], [pitch, 0]], d: 4.5 mm)
+  frame hole_1 = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame pad_seat = place(origin: [pitch / 2, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

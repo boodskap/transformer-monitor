@@ -1,0 +1,17 @@
+partdown 3
+part "Junction box" {
+  bought
+  designation "Junction box, IP65, about 100 x 100 x 50 mm, with five cable glands and an 8-way terminal"
+  material "ABS"
+  color "#b9bcbd"
+  // rough: any box of about this size will do. The glands are left out
+  sketch plan on xy { outline = rect(100 mm, 100 mm, corner: 6 mm) }
+  body = extrude(plan, 42 mm)
+  hollow = shell(open: body.top, wall: 2.5 mm)
+  sketch lid_plan on xy(42 mm) { outline = rect(102 mm, 102 mm, corner: 7 mm) }
+  lid = extrude(lid_plan, 8 mm)
+  frame up = place(origin: [0, 50 mm, 20 mm], z: [0, 1, 0], x: [1, 0, 0])
+  sketch top_entry on up { entry = circle(d: 12 mm) }
+  top_hole = cut(top_entry, depth: 4 mm)
+  frame back = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

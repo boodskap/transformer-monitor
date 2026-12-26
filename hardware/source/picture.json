@@ -1,0 +1,459 @@
+{
+ "model": "model.json",
+ "out": "out",
+ "looks": {
+  "tray": "teal",
+  "shelf": "blue",
+  "panel": "solar_panel",
+  "battery": "lipo",
+  "radio": "pcb_black",
+  "lora": "pcb_black",
+  "board": "pcb",
+  "converter": "#1d4f91",
+  "probe": "steel",
+  "strip": "steel",
+  "magnets": "metal",
+  "pad": "orange",
+  "clamps": "dark",
+  "box": "grey",
+  "battery_plug": "cream",
+  "solar_plug": "cream",
+  "heat_plug": "cream",
+  "sensor_plug": "cream",
+  "heat_switch": "cream",
+  "gland": "dark",
+  "cable": "black"
+ },
+ "cutaway": {
+  "cut": [
+   "base",
+   "hood",
+   "tray",
+   "shade",
+   "spacers",
+   "wire_sleeve",
+   "shelf",
+   "panel",
+   "gland"
+  ],
+  "plane": {
+   "axis": "y",
+   "at": 0,
+   "remove": "-"
+  },
+  "view": [
+   0.25,
+   -1,
+   0.3
+  ],
+  "scene": [
+   {
+    "name": "board_behind",
+    "box": [
+     150,
+     14,
+     330
+    ],
+    "at": [
+     0,
+     57,
+     -85
+    ],
+    "look": "wood"
+   },
+   {
+    "name": "tank",
+    "box": [
+     150,
+     50,
+     330
+    ],
+    "at": [
+     -165,
+     75,
+     -85
+    ],
+    "look": "#7f8f8a"
+   },
+   {
+    "name": "phase_a",
+    "cylinder": [
+     14,
+     330
+    ],
+    "axis": "z",
+    "at": [
+     120,
+     10,
+     -85
+    ],
+    "look": "red"
+   },
+   {
+    "name": "phase_b",
+    "cylinder": [
+     14,
+     330
+    ],
+    "axis": "z",
+    "at": [
+     205,
+     10,
+     -85
+    ],
+    "look": "#d9b52a"
+   },
+   {
+    "name": "phase_c",
+    "cylinder": [
+     14,
+     330
+    ],
+    "axis": "z",
+    "at": [
+     290,
+     10,
+     -85
+    ],
+    "look": "#2f62b5"
+   },
+   {
+    "name": "tail_1",
+    "cylinder": [
+     3.5,
+     36
+    ],
+    "axis": "z",
+    "at": [
+     0,
+     0,
+     -67
+    ],
+    "look": "black"
+   },
+   {
+    "name": "tail_2",
+    "cylinder": [
+     3.5,
+     37
+    ],
+    "axis": "y",
+    "at": [
+     0,
+     15,
+     -85
+    ],
+    "look": "black"
+   },
+   {
+    "name": "tail_3",
+    "cylinder": [
+     3.5,
+     32
+    ],
+    "axis": "z",
+    "at": [
+     0,
+     30,
+     -101
+    ],
+    "look": "black"
+   },
+   {
+    "name": "leads",
+    "cylinder": [
+     2.5,
+     242
+    ],
+    "axis": "x",
+    "at": [
+     171,
+     38,
+     -185
+    ],
+    "look": "black"
+   },
+   {
+    "name": "lead_a",
+    "cylinder": [
+     2.5,
+     56
+    ],
+    "axis": "z",
+    "at": [
+     120,
+     38,
+     -158
+    ],
+    "look": "black"
+   },
+   {
+    "name": "lead_b",
+    "cylinder": [
+     2.5,
+     56
+    ],
+    "axis": "z",
+    "at": [
+     205,
+     38,
+     -158
+    ],
+    "look": "black"
+   },
+   {
+    "name": "lead_c",
+    "cylinder": [
+     2.5,
+     56
+    ],
+    "axis": "z",
+    "at": [
+     290,
+     38,
+     -158
+    ],
+    "look": "black"
+   },
+   {
+    "name": "probe_lead",
+    "cylinder": [
+     2,
+     62
+    ],
+    "axis": "z",
+    "at": [
+     -150,
+     47,
+     -154
+    ],
+    "look": "black"
+   },
+   {
+    "name": "probe_lead_2",
+    "cylinder": [
+     2,
+     101
+    ],
+    "axis": "x",
+    "at": [
+     -100.5,
+     47,
+     -185
+    ],
+    "look": "black"
+   }
+  ],
+  "labels": {
+   "panel": [
+    "Solar panel",
+    "charges the battery",
+    "r"
+   ],
+   "hood": [
+    "Printed hood",
+    "sheds rain",
+    "l"
+   ],
+   "lora": [
+    "XIAO + LoRa radio",
+    "sends the readings",
+    "r"
+   ],
+   "shelf": [
+    "Printed shelf",
+    "away from the high voltage",
+    "r"
+   ],
+   "box": [
+    "Junction box",
+    "all cables join here",
+    "l"
+   ],
+   "tank": [
+    "Transformer tank",
+    "low-voltage side",
+    "l"
+   ],
+   "strip": [
+    "Steel strip",
+    "on two pot magnets",
+    "l"
+   ],
+   "probe": [
+    "Temperature probe",
+    "on the outside of the tank",
+    "l"
+   ],
+   "phase_c": [
+    "Insulated 415 V cable",
+    "never bare metal",
+    "r"
+   ],
+   "clamps": [
+    "Current clamp",
+    "one round each phase",
+    "r"
+   ]
+  }
+ },
+ "exploded": {
+  "view": [
+   0.6,
+   -1,
+   0.5
+  ],
+  "shift": {
+   "clamps": [
+    -250,
+    0,
+    0
+   ],
+   "box": [
+    160,
+    0,
+    0
+   ],
+   "strip": [
+    -90,
+    0,
+    0
+   ],
+   "pad": [
+    -90,
+    0,
+    0
+   ],
+   "probe": [
+    -90,
+    0,
+    0
+   ],
+   "magnets": [
+    -90,
+    0,
+    0
+   ]
+  },
+  "rows": [
+   "panel",
+   "shade",
+   [
+    "spacers",
+    "wire_sleeve"
+   ],
+   "hood",
+   [
+    "radio",
+    "lora",
+    "converter"
+   ],
+   [
+    "battery_plug",
+    "solar_plug",
+    "heat_plug",
+    "sensor_plug"
+   ],
+   "board",
+   "tray",
+   [
+    "battery",
+    "heat_switch"
+   ],
+   "base",
+   "shelf",
+   "gland",
+   "cable",
+   [
+    "strip",
+    "pad",
+    "probe",
+    "magnets",
+    "clamps",
+    "box"
+   ]
+  ],
+  "labels": {
+   "panel": [
+    "Solar panel",
+    "5 V, 60 mA, 68 × 37 mm"
+   ],
+   "shade": [
+    "Sunshade",
+    "printed"
+   ],
+   "wire_sleeve": [
+    "Spacers, wire sleeve",
+    "printed, air gap for cooling"
+   ],
+   "hood": [
+    "Hood",
+    "printed"
+   ],
+   "radio": [
+    "XIAO nRF52840",
+    "runs the program",
+    "r"
+   ],
+   "converter": [
+    "ADS1115 board",
+    "reads the clamps",
+    "l"
+   ],
+   "lora": [
+    "LoRa radio",
+    "Wio-SX1262, same kit",
+    "r"
+   ],
+   "board": [
+    "Circuit board",
+    "hardware/pcb",
+    "r"
+   ],
+   "tray": [
+    "Tray",
+    "printed"
+   ],
+   "battery": [
+    "LiPo battery",
+    "500 mAh, protected"
+   ],
+   "heat_switch": [
+    "Heat switch",
+    "KSD9700, 40 °C, N/C"
+   ],
+   "base": [
+    "Base",
+    "printed"
+   ],
+   "shelf": [
+    "Shelf",
+    "printed"
+   ],
+   "gland": [
+    "Cable gland",
+    "PG9, with its nut"
+   ],
+   "cable": [
+    "Cable tail",
+    "outdoor, 8 cores, 1 m"
+   ],
+   "strip": [
+    "Strip and magnets",
+    "two ferrite pot magnets"
+   ],
+   "probe": [
+    "Probe and foam pad",
+    "DS18B20, 6 × 50 mm steel"
+   ],
+   "box": [
+    "Junction box",
+    "IP65, 8-way terminal"
+   ],
+   "clamps": [
+    "Three clamps",
+    "split core, 0.333 V output"
+   ]
+  }
+ }
+}

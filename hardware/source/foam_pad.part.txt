@@ -1,0 +1,13 @@
+partdown 3
+part "Silicone foam pad" {
+  bought
+  designation "Silicone foam, 3 mm, for 200 °C, 20 x 20 mm, squeezed over the probe"
+  mass 0.5 g
+  color "#c65a3a"
+  // rough: drawn already squeezed by the probe, with a groove for it
+  sketch plan on xy(-3 mm) { outline = rect(22 mm, 20 mm) }
+  body = extrude(plan, 3 mm)
+  sketch groove_plan on xz { groove = circle(d: 6 mm, center: [0, -4 mm]) }
+  groove = cut(groove_plan)
+  frame top = place(origin: [0, 0, 0], z: [0, 0, -1], x: [-1, 0, 0])
+}

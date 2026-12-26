@@ -1,0 +1,13 @@
+partdown 3
+part "Cable tail" {
+  bought
+  designation "Outdoor network cable, 4 twisted pairs, 5 to 8 mm across, 1 m"
+  mass 50 g
+  color "#2b2d2f"
+  // rough: only the first piece is drawn. The jacket ends just above the gland, and only the cores go on into the case
+  param length = 50 mm in 30..400 mm "Length drawn"
+  sketch plan on xy { jacket = circle(d: 7 mm) }
+  jacket = extrude(plan, length)
+  frame end = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame top = place(jacket.top, at: [0, 0])
+}

@@ -1,0 +1,13 @@
+partdown 3
+part "Temperature probe" {
+  bought
+  designation "DS18B20 waterproof probe, 6 x 50 mm steel tip, silicone cable"
+  mass 25 g
+  color "#c5cacd"
+  // It lies on the tank with its cable down. Only the first piece of cable is drawn
+  sketch tip_plan on xz(-25 mm) { tip = circle(d: 6 mm, center: [0, 3 mm]) }
+  tip = extrude(tip_plan, 50 mm)
+  sketch lead_plan on xz(25 mm) { lead = circle(d: 4 mm, center: [0, 3 mm]) }
+  lead = extrude(lead_plan, 40 mm)
+  frame tank = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
